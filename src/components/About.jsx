@@ -9,7 +9,7 @@ export default function About() {
       <img
         src="/me.jpg"
         alt="Mosque"
-        className="mx-auto rounded-lg shadow-lg w-70vw max-w-md"
+        className="mx-auto rounded-lg shadow-lg w-70vw max-w-md  "
       />
     </div>
   );
